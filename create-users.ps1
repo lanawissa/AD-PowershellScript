@@ -29,8 +29,8 @@ foreach ($user in $users) {
       -EmailAddress $email `
       -AccountPassword $password `
       -PasswordNeverExpires $true `
-      -Enabled $true
-      -Path "OU=_USERS,DC=mydomain,DC=com"
+      -Enabled $true `
+      -Path "OU=_USERS,DC=mydomain,DC=com" 
 }
 
 "$first $last | $username | $email"
